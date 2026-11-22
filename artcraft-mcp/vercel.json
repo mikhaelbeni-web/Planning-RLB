@@ -1,4 +1,0 @@
-{
-  "rewrites": [{ "source": "/mcp/:secret", "destination": "/api/mcp?secret=:secret" }],
-  "functions": { "api/mcp.js": { "maxDuration": 60 } }
-}
